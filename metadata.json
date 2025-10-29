@@ -1,0 +1,5 @@
+{
+  "name": "West Virginia GovWatch",
+  "description": "An application for a statewide news organization to monitor local governments across West Virginia. It generates plain language summaries of potential government activities to be used as a tip sheet for reporters.",
+  "requestFramePermissions": []
+}
